@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+.plan-comparison {
+  @apply max-w-2xl mx-auto;
+}
+
+.plans-grid {
+  @apply grid grid-cols-1 md:grid-cols-3 gap-4;
+}
+
+.plan-card {
+  @apply border border-gray-300 rounded-md p-4;
+}
+
+.plan-card:hover {
+  @apply border-gray-400 cursor-pointer;
+}
+
+.plan-card.selected {
+  @apply border-blue-500 bg-blue-50;
+}
+
+.selection-summary {
+  @apply mt-4 p-4 bg-gray-100 rounded-md;
+}
+
+.recommendedBadge {
+  @apply bg-green-500 text-white px-2 py-1 rounded-md;
+}
+
+.annual-cost-calculation {
+  @apply mt-4 p-4 bg-gray-100 rounded-md;
+  @apply border border-gray-300 rounded-md p-4;
+}
